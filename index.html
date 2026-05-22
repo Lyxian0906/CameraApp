@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camera App</title>
+  <link rel="stylesheet" href="syles.css" />
+</head>
+<body>
+
+  <h1>Lyian App Camera</h1>
+
+  <div class="container">
+    <video id="webcam" autoplay muted playsinline></video>
+  </div>
+
+  <div class="buttons">
+    <button id="btnStart">Encender cámara</button>
+    <button id="btnStop">Apagar cámara</button>
+    <button id="btnVideo">Reproducir vídeo</button>
+  </div>
+
+  <div id="videoBox" class="hidden">
+    <video id="videoPlayer" src="skyrim-skeleton.mp4" controls></video>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
